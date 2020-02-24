@@ -1,1 +1,4 @@
-Welcome to the the_world_of_autehntic_kozou wiki!
+# Introduction
+# as Kozou
+# as designer
+# as researcher
